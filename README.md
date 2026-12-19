@@ -1,5 +1,5 @@
 ## Project Link
-[Click Here to View Project](https://1drv.ms/u/c/930f8f96b550a26d/IQDmr82ziQNWQb00LAqr8ICwAWWbrr2Wo3qF8kGmpd0GyS4?e=4BlM5b)
+[Click Here to View Project](https://lava2216.github.io/Diet-Planner/)
 
 # Smart Diet Planner
 
